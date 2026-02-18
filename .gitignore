@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtualenv
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+*.log
+
+# Mac
+.DS_Store
+
+# Data / local state
+data/
+*.sqlite
+*.db
+
+# Models (DO NOT COMMIT)
+models/
+*.gguf
+*.bin
+
+# Env
+.env
